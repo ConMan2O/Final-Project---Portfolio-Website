@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Orbitron:wght@500&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: #38bdf8;
+  margin-bottom: 0.8em;
+  letter-spacing: 1px;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: #1e293b;
+  border-bottom: 2px solid #38bdf8;
+}
+
+nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+ul {
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.resume-box {
+  background-color: #1e293b;
+  padding: 2rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+section {
+  background-color: #1e293b;
+  padding: 1.5rem;
+  border-radius: 10px;
+  min-height: 200px;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  border-left: 4px solid #38bdf8;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(56,189,248,0.3);
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #1e293b;
+  color: #f1f5f9;
+  font-size: 0.9rem;
+  border-top: 2px solid #38bdf8;
+}
+
+@media (min-width: 768px) {
+  main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header, footer {
+    padding: 2rem 4rem;
+  }
+}
+
+@media (max-width: 767px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grid-layout,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-box,
+  .right-column,
+  section {
+    padding: 1rem;
+  }
+}
+
+
